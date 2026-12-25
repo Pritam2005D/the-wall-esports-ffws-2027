@@ -1,5 +1,7 @@
 # THE WALL ESPORTS — FFWS INDIA 2027
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Pritam2005D/the-wall-esports-ffws-2027)
+
 Production-style BCSL504 full-stack project built with HTML5, CSS3, JavaScript, jQuery, AJAX, JSON, CSV, PHP and MySQL.
 
 ## Local setup (XAMPP)
