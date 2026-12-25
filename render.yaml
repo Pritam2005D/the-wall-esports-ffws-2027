@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: the-wall-esports-ffws-2027
+    runtime: docker
+    plan: free
+    healthCheckPath: /index.php

@@ -1,0 +1,42 @@
+{
+  "punch_table": {
+    "1": 12, "2": 9, "3": 8, "4": 7, "5": 6, "6": 5,
+    "7": 4, "8": 3, "9": 2, "10": 1, "11": 0, "12": 0
+  },
+  "map_pool": ["Bermuda", "Kalahari", "Purgatory"],
+  "game_settings": {
+    "gun_attributes": "OFF",
+    "revival_system": "ON",
+    "in_game_mission": "ON",
+    "in_match_quest": "OFF",
+    "high_tier_loot_zone": "OFF",
+    "death_cam": "ON",
+    "standardized_opponent_costumes": "ON",
+    "hide_nickname_elimination_feed": "ON",
+    "loadouts": "ALLOWED",
+    "devices": "Mobile only — no emulators",
+    "forfeit_warning": "10-minute timer",
+    "pov_policy": "Mobile/external software only — no in-game POV recorder"
+  },
+  "eligibility": {
+    "minimum_players": 4,
+    "maximum_players": 6,
+    "minimum_level": 40,
+    "minimum_rank": "Platinum",
+    "minimum_age": 16,
+    "nationality": "India",
+    "proof_options": ["Student ID Card", "Passport", "Driving License"]
+  },
+  "penalties": {
+    "minor": ["Warning", "Point reduction"],
+    "major": ["Match forfeit", "Disqualification"],
+    "repeat": "Escalated severity",
+    "infraction_disconnect": 1
+  },
+  "tie_breakers": [
+    "Most Booyahs",
+    "Most Total Kills",
+    "Highest score in latest match"
+  ]
+}
+
